@@ -1,3 +1,3 @@
 # Welcome to the ITPM_Fall_2021 wiki!
 
-This wiki contains links and information about some useful public repos on GitHub.
+This project contains links to some technical, fun and useful repos that I found.
